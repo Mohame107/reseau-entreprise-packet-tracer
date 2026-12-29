@@ -70,5 +70,3 @@ Liaisons série : R1 – R2 en 10.10.2.0/24 et R2 – R3 en 10.10.3.0/24.
 - Ajouter une sortie Internet avec NAT
 - Créer un Wi-Fi séparé pour les employés
 - Ajouter un VLAN de gestion pour les switchs
-
-Projet réalisé avec l'aide d'une IA pour l'énoncé et les corrections.
